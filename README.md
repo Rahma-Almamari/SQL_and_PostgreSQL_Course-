@@ -30,16 +30,24 @@ In this repo, I will summarize and document everything I have learned and unders
 11. [PostgreSQL as Container in Docker](SectionEleven.md)
 12. [PostgreSQL Complex Datatypes](SectionTwelve.md)
 13. [Database-Side Validation and Constraints](SectionThirteen.md)
-14. [Database Structure Design Patterns](SectionFifteen.md)
-15. [Implementing Database Design Patterns](./SectionFifteen.md)
-16. [Understanding the Internals of PostgreSQL](SectionSixteen.md)
-17. [A Look at Indexes for Performance](SectionSeventeen.md)
-18. [Basic Query Tuning](SectionEighteen.md)
-19. [Advanced Query Tuning](SectionNineteen.md)
-20. [Simplifying Queries with Views](SectionTwenty.md)
-21. [Handling Concurrency and Reversibility with Transactions](./SectionTwentyOne.md)
-22. [Managing Database Design with Schema Migrations](SectionTwentyTwo.md)
-23. [Schema vs Data Migrations](./SectionTwentyThree.md)
+14. [Database Structure Design Patterns](SectionFourteen.md)
+15. How to Build a 'Like' System
+16. How to Build a 'Mention' System
+17. How to Build a 'Hashtag' System
+18. How to Design a 'Follower' System
+19. [Implementing Database Design Patterns](./SectionFifteen.md)
+20. Approaching and Writing Complex Queries
+21. [Understanding the Internals of PostgreSQL](SectionSixteen.md)
+22. [A Look at Indexes for Performance](SectionSeventeen.md)
+23. [Basic Query Tuning](SectionEighteen.md)
+24. [Advanced Query Tuning](SectionNineteen.md)
+25. Simple Common Table Expressions
+26. Recursive Common Table Expressions
+27. [Simplifying Queries with Views](SectionTwenty.md)
+28. Optimizing Queries with Materialized Views
+29. [Handling Concurrency and Reversibility with Transactions](./SectionTwentyOne.md)
+30. [Managing Database Design with Schema Migrations](SectionTwentyTwo.md)
+31. [Schema vs Data Migrations](./SectionTwentyThree.md)
 32. Accessing PostgreSQL From API's
 33. Data Access Pattern - Repositories
 34. Security Around PostgreSQL
