@@ -62,4 +62,6 @@ docker exec -it postgres-course psql -U postgres -d course_db
 ~~NOTE:~~ disconnect by typing `\q` and click enter.
 
 
+![postgre](./images/11.png)
+
 [Back to read me](README.md)
